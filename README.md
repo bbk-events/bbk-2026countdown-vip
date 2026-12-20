@@ -18,6 +18,7 @@
 | `config.js` | **설정 파일** — 행사 시작 시각, RSVP 전송 주소(`formEndpoint`), 전송 방식(`formMode`) |
 | `assets/poster.jpg` | 공식 포스터 키비주얼 1200×1500 (원본 `console/poster_full.jpg` 2880×3600에서 축소) |
 | `assets/og.jpg` | 카톡·문자 링크 미리보기 카드 1200×630 |
+| `assets/ddp_vip_route_map.png` | VIP 입장 동선 지도 925×1890 (북문 하차 → 동측 보행로 → VIP 체크인) |
 | `robots.txt`, `.nojekyll` | 검색엔진 수집 차단(초청 전용) + GitHub Pages 정적 서빙 |
 | `tools/build_assets.py` | 포스터·OG 이미지 다시 만들기 (Pillow) |
 | `tools/verify.py` | 정적 검사: 파일 경로·중복 id·JS 문법·필수 문구·라인업 표기 |
