@@ -377,6 +377,7 @@ main { display: block; padding-bottom: 8px; }
   word-break: keep-all;
 }
 .venue__row dd .dim { color: var(--ink-faint); font-size: 12px; }
+.venue__row dd strong { color: var(--ink); font-weight: 500; }
 
 .venue__actions {
   display: flex;
@@ -409,6 +410,98 @@ main { display: block; padding-bottom: 8px; }
 }
 .btn-map--kakao::before { background: #fee500; box-shadow: 0 0 10px rgba(254, 229, 0, 0.55); }
 .btn-map--naver::before { background: #03c75a; box-shadow: 0 0 10px rgba(3, 199, 90, 0.55); }
+
+/* ── VIP arrival route & parking ────────────────────────── */
+.route-map {
+  margin: 14px 0 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #0b0f16, #070910);
+}
+.route-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.route-map__steps {
+  margin: 0;
+  padding: 14px 20px 16px;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.route-map__step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: #d5dde3;
+  word-break: keep-all;
+}
+.route-map__step em {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  color: #04150f;
+}
+.route-map__step--start em { background: #ffc42e; }
+.route-map__step--walk em { background: var(--mint); }
+.route-map__step--goal em { background: var(--rose); color: #22050c; }
+
+.vip-guide {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+.vip-guide__card {
+  padding: 20px 22px 21px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(92, 255, 208, 0.06), transparent 55%),
+    linear-gradient(180deg, #0b0f16, #070910);
+}
+.vip-guide__card--parking {
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(255, 196, 46, 0.07), transparent 55%),
+    linear-gradient(180deg, #0b0f16, #070910);
+}
+.vip-guide__label {
+  margin: 0 0 8px;
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--mint);
+  opacity: 0.8;
+}
+.vip-guide__card--parking .vip-guide__label { color: #ffc42e; opacity: 0.85; }
+.vip-guide__title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+}
+.vip-guide__body {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #d5dde3;
+  word-break: keep-all;
+  text-wrap: pretty;
+}
+.vip-guide__body strong { color: var(--ink); font-weight: 500; }
 
 /* ── notes / footer ─────────────────────────────────────── */
 .notes { text-align: center; padding-top: 40px; padding-bottom: 40px; }
